@@ -1,0 +1,10 @@
+gradio
+google-genai
+requests
+pandas
+plotly
+pillow
+numpy
+scipy
+gTTS
+SpeechRecognition
